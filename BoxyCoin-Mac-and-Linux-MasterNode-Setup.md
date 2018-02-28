@@ -120,8 +120,7 @@ You will populate the file in the following format: 
 
 So, it will look something like this:
 
-    NINJA1 xxx.xxx.xxx.xxx:21524 dfbdsbnsdfbsdfbhsdfbndfgjhn
-    ASFDGrrtsfgSDFGrgareasgrategrgaweraawg35q 1
+`NINJA1 xxx.xxx.xxx.xxx:21524 dfbdsbnsdfbsdfbhsdfbndfgjhn ASFDGrrtsfgSDFGrgareasgrategrgaweraawg35q 1`
 
 Note that you will need a unique entry for each Master Node. Also, the Transaction ID and Index are the two numbers between quotes, when you ran **masternode outputs** earlier. Index is the smaller number.
 
@@ -132,7 +131,7 @@ Close and restart the BoxyCore wallet.
 ***
 
 
-**Part B - Install and setup remote ARTAX Master Node (LINUX VPS)**
+**Part B - Install and setup remote Boxy Master Node (LINUX VPS)**
 These procedures are for a clean Ubuntu 16.04 server install. If you have an existing installation then some steps may not be required.
 
 This guide will walk you through the steps Before beginning, you will need the following:
