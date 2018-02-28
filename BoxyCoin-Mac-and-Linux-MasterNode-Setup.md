@@ -63,14 +63,14 @@ In the debug console, type **masternode genkey** in order to generate a uniq
 
 **Step 5 - Transfer 10,000 BOXY to each Master Node public address**
 
-To allow your remote Master Node to start you need to send **10,000 BOXY** to each Master Node address in your local wallet, as generated in **Step 3 **that you intend to operate. The transaction needs to be exactly **10,000 BOXY.** When you make this transaction, ensure that you factor in fees. The Boxy wallet will show you the total amount being deposited so ensure this reads exactly **10,000 BOXY**.
+To allow your remote Master Node to start you need to send **10,000 BOXY** to each Master Node address in your local wallet, as generated in **Step 3** that you intend to operate. The transaction needs to be exactly **10,000 BOXY.** When you make this transaction, ensure that you factor in fees. The Boxy wallet will show you the total amount being deposited so ensure this reads exactly **10,000 BOXY**.
 It is important to note that you need to send **exactly 10,000 BOXY in a single transaction** to each Master Node address that you intend to operate.
 
 **Step 6 - Record the transaction and output ID**
 
 The transaction and output ID from the deposit you made into your Master Node public address will need to be added to the Master Node configuration file later on. Fetching this information now will make things a bit easier when we reach that stage. To get the transaction and output ID, go to **Tools** then **Debug Console**. In the debug console type **masternode outputs** and the transaction and output ID will be displayed. If there is no output, you have probably misread **Step 5** of this guide. Record these details for later use.
 
- 
+
 **Step 7 – Create your boxycoin.conf and masternode.conf files.**
 
 On your Mac, navigate to the folder:  **~/Library/Application Support/Boxy** as you did in step 2.
