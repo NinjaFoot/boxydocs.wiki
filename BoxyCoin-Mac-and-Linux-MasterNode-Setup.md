@@ -118,7 +118,7 @@ You will populate the file in the following format: 
 
 **ALIAS IPADDRESS:21524 PRIVKEY TRANSACTIONID INDEX**
 
-So, it will look something like this:
+So, it will look something like this (should be on one line per masternode):
 
 `NINJA1 xxx.xxx.xxx.xxx:21524 dfbdsbnsdfbsdfbhsdfbndfgjhn ASFDGrrtsfgSDFGrgareasgrategrgaweraawg35q 1`
 
