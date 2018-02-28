@@ -35,7 +35,7 @@ Download and Run the BoxyCore application file, **BoxyCoin-qt**. It is a good
 
 Upon opening BoxyCore for the first time. Your data will be stored in a default directory. This includes wallet.dat. The folder is:
 
-**~/Library/Application Support/Boxy**
+**~/Library/Application Support/BoxyCoin**
 
 This folder is normally hidden, but you can navigate to it easily by going to **Finder > Go > Go to Folder…** In the new window, simply copy the path above and click the **Go** button.
 
@@ -73,7 +73,7 @@ The transaction and output ID from the deposit you made into your Master Node pu
 
 **Step 7 – Create your boxycoin.conf and masternode.conf files.**
 
-On your Mac, navigate to the folder:  **~/Library/Application Support/Boxy** as you did in step 2.
+On your Mac, navigate to the folder:  **~/Library/Application Support/BoxyCoin** as you did in step 2.
 
 Open boxycoin.conf with TextEdit, and paste the following configuration settings into the editor:
 
