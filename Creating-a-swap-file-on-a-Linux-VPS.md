@@ -1,4 +1,4 @@
-# Creating a swap file on a Linux VPS
+### Creating a swap file on a Linux VPS
 
 
 If you have less than 2GB of RAM allocated for your VPS, the compile step may result in an error due to insufficient RAM. To remedy this, you can create a swap file. The swap file makes space on your hard drive that the server can use as simulated extra RAM. Run these commands to make a swap file:
