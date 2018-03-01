@@ -1,6 +1,6 @@
-***
+## BoxyCoin Mac and Linux MasterNode Setup
 
-**Requirements:**
+### **Requirements:**
 
 1. 10,000 Boxy per Master Node
 
@@ -19,10 +19,8 @@ If you have trouble with this guide, come see us in the #support and #masternode
 
 
 ***
-
-
-**Part A - Install and setup local BoxyCore wallet (Mac)**
-
+### **Part A - Install and setup local BoxyCore wallet (Mac)**   
+***   
 **Step 1 – Download BoxyCore wallet**
 
 
@@ -129,9 +127,9 @@ Close and restart the BoxyCore wallet.
 
 
 ***
+### **Part B - Install and setup remote Boxy Master Node (LINUX VPS)**
+***
 
-
-**Part B - Install and setup remote Boxy Master Node (LINUX VPS)**
 These procedures are for a clean Ubuntu 16.04 server install. If you have an existing installation then some steps may not be required.
 
 This guide will walk you through the steps Before beginning, you will need the following:
@@ -285,7 +283,9 @@ To check the status of the blockchain synchronization, type:
 
 Once you are synced, the Master Node is ready to be started. To start the Master Node, we will go back to the Mac wallet.
 
-**Part C – Launch The Masternode from your Mac BoxyCore Wallet**
+***
+### **Part C – Launch The Masternode from your Mac BoxyCore Wallet**
+***
 
 Now that your masternode is synced, and your wallet is running. Make sure your wallet is unlocked, and then to go to the debug console again (**Tools, Debug Console**). Enter the following command:
 
