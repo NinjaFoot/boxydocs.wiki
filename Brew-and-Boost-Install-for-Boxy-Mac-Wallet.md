@@ -8,4 +8,4 @@ Once installation is complete, you can install boost using this command:
 
 Your Mac Boxy wallet should run after these steps. If you are still having issues, please notify us in **#support** on the Boxy Discord server.
 
-Further information about Homebrew can be found at: [https://brew.sh](https://brew.sh)
+Further information about brew can be found at: [https://brew.sh](https://brew.sh)
