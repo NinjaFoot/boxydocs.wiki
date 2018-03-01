@@ -11,9 +11,9 @@ If you have less than 2GB of RAM allocated for your VPS, the compile step may re
 
 `sudo swapon /swapfile`
 
-The above commands changes have enabled the swap file for the current session. However, if we reboot, the server will not retain the swap settings automatically. We can change this by adding the swap file to our `/etc/fstab` file.
+The above commands changes have enabled the swap file for the current session. However, if we reboot, the server will not retain the swap settings automatically. We can change this by adding the swap file to our **/etc/fstab** file.
 
-You can add the swap file information to the end of your `/etc/fstab` file by typing:
+You can add the swap file information to the end of your **/etc/fstab** file by typing:
 
 `echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab`
 
